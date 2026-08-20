@@ -28,7 +28,7 @@ fun OrderListView(
 
     Scaffold(
         topBar = {
-            TopAppBar(title = { Text("Clover Sport Orders") })
+            TopAppBar(title = { Text("Sample Orders") })
         },
         floatingActionButton = {
             FloatingActionButton(onClick = onAddOrderClick) {

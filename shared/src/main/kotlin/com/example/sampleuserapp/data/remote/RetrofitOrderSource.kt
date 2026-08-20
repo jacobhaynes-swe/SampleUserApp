@@ -142,7 +142,7 @@ fun createRetrofitOrderSource(): RemoteOrderSource {
         .build()
 
     val retrofit = Retrofit.Builder()
-        .baseUrl("https://api.clover-sport-interview.com/")
+        .baseUrl("https://api.sample-orders-system.com/")
         .client(okHttpClient)
         .addConverterFactory(GsonConverterFactory.create())
         .build()

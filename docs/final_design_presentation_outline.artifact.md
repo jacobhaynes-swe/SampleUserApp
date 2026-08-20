@@ -5,7 +5,7 @@ This outline is designed for a Senior Android Developer interview, focusing on l
 ---
 
 ## 1. System Considerations (The "QE Perspective")
-*Before choosing tech, I identified the high-level risks in the Clover prompt:*
+*Before choosing tech, I identified the high-level risks in the design prompt:*
 
 *   **Scale**: "100s of orders" requires efficient list rendering and lazy loading (Pagination).
 *   **Reliability**: "Viewable offline" requires a robust local caching strategy (SSOT).
